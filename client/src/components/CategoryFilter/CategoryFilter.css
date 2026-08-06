@@ -1,0 +1,19 @@
+.categories{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:20px;
+}
+
+.categories button{
+    padding:10px 18px;
+    border:none;
+    background:#1976d2;
+    color:white;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.categories button:hover{
+    background:#0d47a1;
+}
